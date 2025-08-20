@@ -1,0 +1,11 @@
+frmAction = 110, 110, 615, 558, , 132, 132, 637, 580, 
+modMain = 22, 22, 527, 470, 
+clsStatistik = 44, 44, 549, 492, 
+modError = 66, 66, 571, 514, 
+clsStamm = 88, 88, 593, 536, 
+modOpTools = 198, 198, 703, 646, 
+clsProcess = 200, 200, 856, 841, 
+clsNNEK = 198, 207, 1299, 691, 
+clsSendInput = 176, 184, 1277, 668, 
+clsArtikelDB = 36, 108, 540, 958, 
+modSqlOp = 36, 108, 540, 958, Z

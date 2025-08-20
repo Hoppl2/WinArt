@@ -1,0 +1,3 @@
+VBGROUP 5.0
+StartupProject=winart.vbp
+Project=..\winwawi\op32.vbp
